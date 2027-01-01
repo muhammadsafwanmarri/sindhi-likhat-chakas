@@ -2,7 +2,7 @@
 
 سنڌي ۾ لکڻ جي رفتار ۽ درستگي پرکڻ جي مفت ويب سائيٽ.
 
-**ويب سائيٽ:** https://muhammadsafwanmarri.github.io/sindhi-lakat-chakas/
+**ويب سائيٽ:** https://muhammadsafwanmarri.github.io/sindhi-likhat-chakas/
 
 ## GitHub Pages تي رکڻ
 1. هن ريپو ۾ سڀ فائلون (index.html، 404.html، README.md، آئڪن ۽ og-image.png) اپلوڊ ڪريو.
